@@ -2,7 +2,7 @@
 
 ## Installation
 
-1. Download the latest `createsignalbox-x.x.x.jar` from the [Releases](https://github.com/saunhardy/create-signalbox/releases) page.
+1. Download the latest `createsignalbox-x.x.x.jar` from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-signalbox).
 2. Place the `.jar` file in your `.minecraft/mods/` folder (alongside NeoForge and optionally the Create mod).
 3. Launch Minecraft.
 
