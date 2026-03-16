@@ -59,13 +59,7 @@ The rest of the defaults will work out of the box.
 
 ## Testing Your Webhook
 
-You can verify your webhook is working with the in-game command:
-
-```
-/signalbox test
-```
-
-This sends a test notification to your configured webhook and reports success or failure in chat. Requires OP level 2.
+Run `/signalbox test` to verify your webhook is working. See [[Commands]] for details.
 
 ## Result
 

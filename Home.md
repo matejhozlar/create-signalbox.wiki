@@ -27,3 +27,4 @@ When a train crashes, the mod automatically sends a detailed report to a Discord
 ## Pages
 
 - [[Setup]] — How to install the mod and configure Discord webhooks
+- [[Commands]] — In-game commands reference
