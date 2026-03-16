@@ -24,44 +24,44 @@ To receive notifications in Discord, you need to create a webhook in the channel
 On first launch, the mod generates a config file at:
 
 ```
-/serverconfig/createsignalbox-common.toml
+/config/createsignalbox-common.toml
 ```
 
 You can also access all settings in-game via **Mods** → **Create: Signalbox** → **Config**.
 
 ### Webhook Settings (`[webhook]`)
 
-| Option             | Default | Description                                                          |
-| ------------------ | ------- | -------------------------------------------------------------------- |
-| `webhookUrl`       | `""`    | Global webhook URL — used by all events unless overridden per-event  |
-| `useDiscordFormat` | `true`  | `true` = Discord embed, `false` = raw JSON                           |
-| `timeoutMs`        | `5000`  | HTTP request timeout (1000–30000 ms)                                 |
-| `serverName`       | `""`    | Optional server name shown in the embed footer                       |
+| Option             | Default | Description                                                         |
+| ------------------ | ------- | ------------------------------------------------------------------- |
+| `webhookUrl`       | `""`    | Global webhook URL — used by all events unless overridden per-event |
+| `useDiscordFormat` | `true`  | `true` = Discord embed, `false` = raw JSON                          |
+| `timeoutMs`        | `5000`  | HTTP request timeout (1000–30000 ms)                                |
+| `serverName`       | `""`    | Optional server name shown in the embed footer                      |
 
 ### Event Settings (`[events]`)
 
 #### Train Crash (`[events.trainCrash]`)
 
-| Option            | Default | Description                                                                              |
-| ----------------- | ------- | ---------------------------------------------------------------------------------------- |
-| `enabled`         | `true`  | Toggle train crash notifications on/off                                                  |
+| Option            | Default | Description                                                                               |
+| ----------------- | ------- | ----------------------------------------------------------------------------------------- |
+| `enabled`         | `true`  | Toggle train crash notifications on/off                                                   |
 | `cooldownSeconds` | `60`    | Cooldown in seconds before the same train can trigger another notification (0 to disable) |
 | `webhookUrl`      | `""`    | Override webhook URL for train crashes (leave empty to use the global webhook)            |
 
 #### Train Derailment (`[events.trainDerail]`)
 
-| Option            | Default | Description                                                                                  |
-| ----------------- | ------- | -------------------------------------------------------------------------------------------- |
-| `enabled`         | `true`  | Toggle non-crash derailment notifications on/off                                             |
-| `cooldownSeconds` | `60`    | Cooldown in seconds before the same train can trigger another notification (0 to disable)     |
-| `webhookUrl`      | `""`    | Override webhook URL for train derailments (leave empty to use the global webhook)            |
+| Option            | Default | Description                                                                               |
+| ----------------- | ------- | ----------------------------------------------------------------------------------------- |
+| `enabled`         | `true`  | Toggle non-crash derailment notifications on/off                                          |
+| `cooldownSeconds` | `60`    | Cooldown in seconds before the same train can trigger another notification (0 to disable) |
+| `webhookUrl`      | `""`    | Override webhook URL for train derailments (leave empty to use the global webhook)        |
 
 #### Train Lifecycle (`[events.trainLifecycle]`)
 
-| Option            | Default | Description                                                                          |
-| ----------------- | ------- | ------------------------------------------------------------------------------------ |
-| `creationEnabled` | `true`  | Toggle notifications when a train is assembled                                       |
-| `deletionEnabled` | `true`  | Toggle notifications when a train is disassembled                                    |
+| Option            | Default | Description                                                                             |
+| ----------------- | ------- | --------------------------------------------------------------------------------------- |
+| `creationEnabled` | `true`  | Toggle notifications when a train is assembled                                          |
+| `deletionEnabled` | `true`  | Toggle notifications when a train is disassembled                                       |
 | `webhookUrl`      | `""`    | Override webhook URL for train lifecycle events (leave empty to use the global webhook) |
 
 ### Minimal Setup
