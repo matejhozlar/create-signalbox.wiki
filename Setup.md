@@ -31,19 +31,20 @@ You can also access all settings in-game via **Mods** → **Create: Signalbox** 
 
 ### Webhook Settings (`[webhook]`)
 
-| Option             | Default | Description                                    |
-| ------------------ | ------- | ---------------------------------------------- |
-| `webhookUrl`       | `""`    | Discord webhook URL or custom API endpoint     |
-| `useDiscordFormat` | `true`  | `true` = Discord embed, `false` = raw JSON     |
-| `timeoutMs`        | `5000`  | HTTP request timeout (1000–30000 ms)           |
-| `serverName`       | `""`    | Optional server name shown in the embed footer |
+| Option             | Default | Description                                                          |
+| ------------------ | ------- | -------------------------------------------------------------------- |
+| `webhookUrl`       | `""`    | Global webhook URL — used by all events unless overridden per-event  |
+| `useDiscordFormat` | `true`  | `true` = Discord embed, `false` = raw JSON                           |
+| `timeoutMs`        | `5000`  | HTTP request timeout (1000–30000 ms)                                 |
+| `serverName`       | `""`    | Optional server name shown in the embed footer                       |
 
 ### Event Settings (`[events]`)
 
-| Option                              | Default | Description                                                                    |
-| ----------------------------------- | ------- | ------------------------------------------------------------------------------ |
-| `events.trainCrash.enabled`         | `true`  | Toggle train crash notifications on/off                                        |
+| Option                              | Default | Description                                                                              |
+| ----------------------------------- | ------- | ---------------------------------------------------------------------------------------- |
+| `events.trainCrash.enabled`         | `true`  | Toggle train crash notifications on/off                                                  |
 | `events.trainCrash.cooldownSeconds` | `60`    | Cooldown in seconds before the same train can trigger another notification (0 to disable) |
+| `events.trainCrash.webhookUrl`      | `""`    | Override webhook URL for train crashes (leave empty to use the global webhook)            |
 
 ### Minimal Setup
 
