@@ -40,9 +40,10 @@ You can also access all settings in-game via **Mods** → **Create: Signalbox** 
 
 ### Event Settings (`[events]`)
 
-| Option                     | Default | Description                             |
-| -------------------------- | ------- | --------------------------------------- |
-| `events.trainCrash.enabled` | `true`  | Toggle train crash notifications on/off |
+| Option                              | Default | Description                                                                    |
+| ----------------------------------- | ------- | ------------------------------------------------------------------------------ |
+| `events.trainCrash.enabled`         | `true`  | Toggle train crash notifications on/off                                        |
+| `events.trainCrash.cooldownSeconds` | `60`    | Cooldown in seconds before the same train can trigger another notification (0 to disable) |
 
 ### Minimal Setup
 
