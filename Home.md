@@ -12,6 +12,7 @@ When a train crashes, the mod automatically sends a detailed report to a Discord
 - **Discord Webhook Support** — Crash reports are formatted as colour-coded Discord embeds with inline fields and ISO timestamps. Optionally include a server name in the footer.
 - **Custom API Support** — Disable Discord formatting to send a flat JSON payload to any HTTP endpoint via plain `POST`.
 - **Conditional Loading** — The mod loads cleanly without Create installed. The mixin is only applied when Create is detected.
+- **Test Command** — Run `/signalbox test` in-game to verify your webhook is configured correctly.
 
 ## Requirements
 

@@ -57,6 +57,16 @@ At minimum, you only need to set the `webhookUrl` to the URL you copied from Dis
 
 The rest of the defaults will work out of the box.
 
+## Testing Your Webhook
+
+You can verify your webhook is working with the in-game command:
+
+```
+/signalbox test
+```
+
+This sends a test notification to your configured webhook and reports success or failure in chat. Requires OP level 2.
+
 ## Result
 
 Once configured, any train crash in-game will automatically send a report to your Discord channel:
