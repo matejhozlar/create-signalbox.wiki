@@ -29,22 +29,28 @@ On first launch, the mod generates a config file at:
 
 You can also access all settings in-game via **Mods** → **Create: Signalbox** → **Config**.
 
-### Options
+### Webhook Settings (`[webhook]`)
 
-| Option              | Default | Description                                    |
-| ------------------- | ------- | ---------------------------------------------- |
-| `webhookUrl`        | `""`    | Discord webhook URL or custom API endpoint     |
-| `useDiscordFormat`  | `true`  | `true` = Discord embed, `false` = raw JSON     |
-| `timeoutMs`         | `5000`  | HTTP request timeout (1000–30000 ms)           |
-| `serverName`        | `""`    | Optional server name shown in the embed footer |
-| `trainCrashEnabled` | `true`  | Toggle train crash notifications on/off        |
+| Option             | Default | Description                                    |
+| ------------------ | ------- | ---------------------------------------------- |
+| `webhookUrl`       | `""`    | Discord webhook URL or custom API endpoint     |
+| `useDiscordFormat` | `true`  | `true` = Discord embed, `false` = raw JSON     |
+| `timeoutMs`        | `5000`  | HTTP request timeout (1000–30000 ms)           |
+| `serverName`       | `""`    | Optional server name shown in the embed footer |
+
+### Event Settings (`[events]`)
+
+| Option                     | Default | Description                             |
+| -------------------------- | ------- | --------------------------------------- |
+| `events.trainCrash.enabled` | `true`  | Toggle train crash notifications on/off |
 
 ### Minimal Setup
 
 At minimum, you only need to set the `webhookUrl` to the URL you copied from Discord:
 
 ```toml
-webhookUrl = "https://discord.com/api/webhooks/your-webhook-url-here"
+[webhook]
+    webhookUrl = "https://discord.com/api/webhooks/your-webhook-url-here"
 ```
 
 The rest of the defaults will work out of the box.
