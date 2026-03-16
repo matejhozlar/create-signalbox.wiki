@@ -8,7 +8,7 @@
 
 ## Creating a Discord Webhook
 
-To receive crash notifications in Discord, you need to create a webhook in the channel where you want reports to appear.
+To receive notifications in Discord, you need to create a webhook in the channel where you want reports to appear.
 
 1. Open your Discord server and right-click the channel you want to use.
 2. Go to **Edit Channel** → **Integrations**. Click **Create Webhook**.
@@ -40,11 +40,29 @@ You can also access all settings in-game via **Mods** → **Create: Signalbox** 
 
 ### Event Settings (`[events]`)
 
-| Option                              | Default | Description                                                                              |
-| ----------------------------------- | ------- | ---------------------------------------------------------------------------------------- |
-| `events.trainCrash.enabled`         | `true`  | Toggle train crash notifications on/off                                                  |
-| `events.trainCrash.cooldownSeconds` | `60`    | Cooldown in seconds before the same train can trigger another notification (0 to disable) |
-| `events.trainCrash.webhookUrl`      | `""`    | Override webhook URL for train crashes (leave empty to use the global webhook)            |
+#### Train Crash (`[events.trainCrash]`)
+
+| Option            | Default | Description                                                                              |
+| ----------------- | ------- | ---------------------------------------------------------------------------------------- |
+| `enabled`         | `true`  | Toggle train crash notifications on/off                                                  |
+| `cooldownSeconds` | `60`    | Cooldown in seconds before the same train can trigger another notification (0 to disable) |
+| `webhookUrl`      | `""`    | Override webhook URL for train crashes (leave empty to use the global webhook)            |
+
+#### Train Derailment (`[events.trainDerail]`)
+
+| Option            | Default | Description                                                                                  |
+| ----------------- | ------- | -------------------------------------------------------------------------------------------- |
+| `enabled`         | `true`  | Toggle non-crash derailment notifications on/off                                             |
+| `cooldownSeconds` | `60`    | Cooldown in seconds before the same train can trigger another notification (0 to disable)     |
+| `webhookUrl`      | `""`    | Override webhook URL for train derailments (leave empty to use the global webhook)            |
+
+#### Train Lifecycle (`[events.trainLifecycle]`)
+
+| Option            | Default | Description                                                                          |
+| ----------------- | ------- | ------------------------------------------------------------------------------------ |
+| `creationEnabled` | `true`  | Toggle notifications when a train is assembled                                       |
+| `deletionEnabled` | `true`  | Toggle notifications when a train is disassembled                                    |
+| `webhookUrl`      | `""`    | Override webhook URL for train lifecycle events (leave empty to use the global webhook) |
 
 ### Minimal Setup
 
@@ -63,8 +81,8 @@ Run `/signalbox test` to verify your webhook is working. See [[Commands]] for de
 
 ## Result
 
-Once configured, any train crash in-game will automatically send a report to your Discord channel:
+Once configured, train events will automatically send reports to your Discord channel:
 
 ![Train Crash Report embed in Discord](images/discord-notification.png)
 
-The embed includes the train name, speed, carriage count, dimension, position, owner, driver, and your server name in the footer.
+Each event type uses a distinct embed colour: red for crashes, yellow for derailments, green for train creation, and red for train removal.
