@@ -1,6 +1,6 @@
-# Create: Signalbox
+# Create: Webhooks
 
-**Create: Signalbox** is a NeoForge mod that sends configurable webhook notifications for in-game events from the [Create](https://github.com/Creators-of-Create/Create) mod.
+**Create: Webhooks** is a NeoForge mod that sends configurable webhook notifications for in-game events from the [Create](https://github.com/Creators-of-Create/Create) mod.
 
 Automatically sends detailed reports to a Discord webhook or any custom API endpoint when trains crash, derail, or are assembled/disassembled — no backend server required.
 
@@ -15,7 +15,7 @@ Automatically sends detailed reports to a Discord webhook or any custom API endp
 - **Custom API Support** — Disable Discord formatting to send a flat JSON payload to any HTTP endpoint via plain `POST`.
 - **Per-Event Webhook URLs** — Send different event types to different webhooks, or use a single global one for everything.
 - **Conditional Loading** — The mod loads cleanly without Create installed. Mixins are only applied when Create is detected.
-- **Test Command** — Run `/signalbox test` in-game to verify your webhook is configured correctly.
+- **Test Command** — Run `/webhooks test` in-game to verify your webhook is configured correctly.
 
 ## Requirements
 

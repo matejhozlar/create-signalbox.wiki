@@ -1,8 +1,8 @@
 # Commands
 
-All commands are under `/signalbox` and require **OP level 2** (server operator).
+All commands are under `/webhooks` and require **OP level 2** (server operator).
 
-## `/signalbox test`
+## `/webhooks test`
 
 Sends a test notification to your configured webhook and reports success or failure in chat.
 

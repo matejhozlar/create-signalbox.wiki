@@ -2,7 +2,7 @@
 
 ## Installation
 
-1. Download the latest `createsignalbox-x.x.x.jar` from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-signalbox).
+1. Download the latest `createwebhooks-x.x.x.jar` from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-webhooks).
 2. Place the `.jar` file in your `.minecraft/mods/` folder (alongside NeoForge and optionally the Create mod).
 3. Launch Minecraft.
 
@@ -24,10 +24,10 @@ To receive notifications in Discord, you need to create a webhook in the channel
 On first launch, the mod generates a config file at:
 
 ```
-/config/createsignalbox-common.toml
+/config/createwebhooks-common.toml
 ```
 
-You can also access all settings in-game via **Mods** → **Create: Signalbox** → **Config**.
+You can also access all settings in-game via **Mods** → **Create: Webhooks** → **Config**.
 
 ### Webhook Settings (`[webhook]`)
 
@@ -77,7 +77,7 @@ The rest of the defaults will work out of the box.
 
 ## Testing Your Webhook
 
-Run `/signalbox test` to verify your webhook is working. See [[Commands]] for details.
+Run `/webhooks test` to verify your webhook is working. See [[Commands]] for details.
 
 ## Result
 
